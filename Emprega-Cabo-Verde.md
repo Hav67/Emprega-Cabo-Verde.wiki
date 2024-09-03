@@ -1,4 +1,5 @@
 Welcome to the Emprega-Cabo-Verde wiki!
+tabela de requisitos funcionais
 
 | ID            | DESCRIÇÃO                               |ENTRADA                           | SAÍDA                                 | PRÉ-CONDIÇÕES | 
 | ------------- | -------------                           |-------------                     | -------------                         | ------------- | 
